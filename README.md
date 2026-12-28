@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./saki.webp" width="100%" alt="Saki">
+  <img src="./hero-vs-slime.svg" width="100%" alt="hero-vs-slime.svg">
 </p>
